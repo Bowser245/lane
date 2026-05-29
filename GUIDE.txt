@@ -1,0 +1,94 @@
+🎮 GUIDE D'INSTALLATION - MINECRAFT LAUNCHER (WINDOWS)
+
+Ce guide va t'aider à configurer tout ce qu'il faut pour lancer le jeu en moins de 5 minutes.
+
+Note :
+Les textes formulés comme ca sont des choses a copier
+Ex:
+------------------
+https://google.com
+------------------
+
+_______________________
+🛠 1. INSTALLER PYTHON
+
+Le launcher fonctionne avec le langage Python.
+
+    Va sur
+    ---------------------------------
+    https://www.python.org/downloads/.
+    ---------------------------------
+    Clique sur le bouton jaune "Download Python 3.12" (ou plus récent).
+
+    IMPORTANT : Au début de l'installation, coche bien la case "Add Python.exe to PATH". C'est obligatoire pour que les commandes fonctionnent !
+
+    Clique sur "Install Now".
+
+
+____________________________
+☕ 2. INSTALLER JAVA (JRE 21)
+
+Minecraft a besoin de Java pour tourner.
+
+    Télécharge Java 21 sur
+    ---------------------------------------------------
+    https://adoptium.net/fr/temurin/releases?version=21.
+    ---------------------------------------------------
+    Choisis le "JRE" pour Windows (fichier .msi ou .exe).
+
+    Installe-le normalement.
+
+
+_____________________________________________
+💻 3. INSTALLER LES BIBLIOTHÈQUES (LES OUTILS)
+
+Il faut maintenant installer les petits modules qui font marcher le launcher.
+
+    Appuie sur la touche Windows de ton clavier, tape "cmd" et appuie sur Entrée.
+
+    Dans la fenêtre noire qui s'ouvre, copie et colle cette ligne puis appuie sur Entrée :
+    ------------------------------------------------
+    pip install minecraft-launcher-lib pynput psutil
+    ------------------------------------------------
+    Attends que le texte arrête de défiler. Si c'est écrit "Successfully installed", c'est parfait !
+
+
+___________________
+🚀 4. LANCER LE JEU
+
+    Va dans le dossier où se trouve le fichier MinecraftLauncher.pyw.
+
+    Fais un double-clic dessus.
+
+    Entre ton Pseudo, choisis ta Version, et mets la RAM (par exemple 4 ou 8).
+
+    Clique sur JOUER. (Le premier lancement est long car il télécharge le jeu, c'est normal).
+
+
+__________________________
+📁 5. OÙ SONT MES FICHIERS ?
+
+Tous tes fichiers (mondes, serveurs, screenshots, resource packs) ne sont pas mélangés à ton PC. Ils se trouvent ici :
+
+    Appuie sur Windows + R, tape
+    ---------
+    %appdata%
+    ---------
+    et cherche le dossier .minecraft_custom.
+
+    C'est là que tu dois mettre tes maps ou tes packs de textures.
+
+
+______________________________
+🛑 6. COMMENT QUITTER / URGENCE
+
+    Normalement : Quitte Minecraft depuis le menu du jeu.
+
+    En cas de bug (Crash/Freeze) : Si le jeu bloque tout ton PC, reste appuyé sur ces 3 touches en même temps :
+    Echap + X + K
+    Cela tuera instantanément le processus Java et te rendra la main sur ton bureau.
+
+_________________________________
+Édition : Windows V1.1 - Bon jeu !
+ - Rédigé par Gemini
+ - Modifié par Mathéo
